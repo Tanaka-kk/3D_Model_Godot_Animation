@@ -1,0 +1,32 @@
+[gd_scene load_steps=6 format=3 uid="uid://byqvg5ckwhor8"]
+
+[ext_resource type="Script" uid="uid://bjstca0qr5eay" path="res://scene/main.gd" id="1_brvut"]
+[ext_resource type="PackedScene" uid="uid://b4rk7ty1q6k15" path="res://asset/Fast Run.tscn" id="2_brvut"]
+[ext_resource type="PackedScene" uid="uid://bxloen5wficfi" path="res://asset/Dying.tscn" id="3_0ha60"]
+[ext_resource type="PackedScene" uid="uid://bcdost547uato" path="res://asset/Walking.tscn" id="4_4j5ol"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_brvut"]
+size = Vector3(50, 1, 50)
+
+[node name="main" type="Node3D"]
+script = ExtResource("1_brvut")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.57402, 0.818842, 0, -0.818842, 0.57402, -0.745728, 89.1588, -3.59364)
+light_energy = 3.0
+shadow_enabled = true
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.867644, 0.497186, 0, -0.497186, 0.867644, 15.2651, 26.1208, 40.9202)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1.97702, 0, 0, 0, 1, 0, 0, 0, 1, 22.0383, -0.463009, 0.409195)
+mesh = SubResource("BoxMesh_brvut")
+
+[node name="Dying" parent="." instance=ExtResource("3_0ha60")]
+
+[node name="Fast Run" parent="." instance=ExtResource("2_brvut")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.2201, 0, 0)
+
+[node name="Walking" parent="." instance=ExtResource("4_4j5ol")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.6612, 0, 0)

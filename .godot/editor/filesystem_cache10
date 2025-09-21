@@ -1,0 +1,21 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1758449530
+export_presets.cfg::TextFile::-1::1758449510::0::1::::<><><>0<>0<><>::
+icon.svg::CompressedTexture2D/CompressedTexture2D::7047149675194235643::1758445619::1758449463::1::::<><><>0<>0<>9d10a19e8d1f7b717084a81e22c2c6af<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://asset/::1758449463
+Dying.fbx::PackedScene/PackedScene::6747782578891637496::1758446734::1758449463::1::::<><><>0<>0<>ed8aa57ceb93e14dd8b47eb4df7c944a<>res://.godot/imported/Dying.fbx-49e3411d92db74470c28b1e434fc01f3.scn::
+Dying.tscn::PackedScene/PackedScene::4024330153891115786::1758449398::0::1::::<><><>0<>0<><>::
+Fast Run.fbx::PackedScene/PackedScene::7110158970140762857::1758446734::1758449463::1::::<><><>0<>0<>5c31e85fc71ce901a0b10f9216976b03<>res://.godot/imported/Fast Run.fbx-c61ed958af6f39c67072fbef5cb8329d.scn::
+Fast Run.tscn::PackedScene/PackedScene::4457656922570569714::1758449398::0::1::::<><><>0<>0<><>::
+Locomotion-Library.res::AnimationLibrary/AnimationLibrary::8724105843146401664::1758445695::0::1::::<><><>0<>0<><>::
+Melee-Library--OLD.res::AnimationLibrary/AnimationLibrary::1360098959342803832::1758445695::0::1::::<><><>0<>0<><>::
+Mixamo BoneMap.tres::BoneMap/BoneMap::669624810488455992::1758445718::0::1::::<><><>0<>0<><>::
+Walking.fbx::PackedScene/PackedScene::8786676182891140941::1758446734::1758449463::1::::<><><>0<>0<>7b6dfbf748501d80ce34cbe091288ad3<>res://.godot/imported/Walking.fbx-03748046e6e4cbd0446f8a4874913149.scn::
+Walking.tscn::PackedScene/PackedScene::2533874732069325780::1758449398::0::1::::<><><>0<>0<><>::
+::res://docs/::1758449519
+index.apple-touch-icon.png::CompressedTexture2D/CompressedTexture2D::1864700750285441642::1758449519::1758449530::1::::<><><>0<>0<>65ea7004dfc92e0774383cb494d24d23<>res://.godot/imported/index.apple-touch-icon.png-b21a756d869f84af832970a74d8371bc.ctex::
+index.icon.png::CompressedTexture2D/CompressedTexture2D::228109429126125938::1758449519::1758449530::1::::<><><>0<>0<>6d361885889ba1568e68fe6bef8f666b<>res://.godot/imported/index.icon.png-b92c9a802ad4b78e247784454a6b506f.ctex::
+index.png::CompressedTexture2D/CompressedTexture2D::7880208517362965078::1758449519::1758449530::1::::<><><>0<>0<>4fa1808017114d538ee0904513b4f8b8<>res://.godot/imported/index.png-0c78d14d192abe5f22f8c25928ca1ab8.ctex::
+::res://scene/::1758449530
+main.gd::GDScript::3056436309829819752::1758447792::0::1::::<>Node3D<><>0<>0<><>::
+main.tscn::PackedScene::4105270325956518515::1758449530::0::1::::<><><>0<>0<><>::uid://bjstca0qr5eay::::res://scene/main.gd<>uid://b4rk7ty1q6k15::::res://asset/Fast Run.tscn<>uid://bxloen5wficfi::::res://asset/Dying.tscn<>uid://bcdost547uato::::res://asset/Walking.tscn
